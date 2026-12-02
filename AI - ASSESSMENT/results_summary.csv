@@ -1,0 +1,4 @@
+Method,Accuracy,Macro F1
+Baseline (always unacc),0.7002,0.2059
+Algorithm A (ordered rules),0.8895,0.7891
+Algorithm B (weighted scoring),0.8657,0.6534
