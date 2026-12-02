@@ -1,3 +1,4 @@
+# Code assisted by Claude (Anthropic), 2 December 2026. Referenced as the brief requires.
 import pandas as pd
 
 columns = ["buying", "maint", "doors", "persons", "lug_boot", "safety", "class"]
